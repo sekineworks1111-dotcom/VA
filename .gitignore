@@ -1,0 +1,18 @@
+# 動画ファイル（サイズが大きいためGitHubにアップロードしない）
+*.mp4
+
+# Python関連
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# YOLOモデル
+*.pt
+
+# 出力ファイル
+volleyball_analyzed.mp4
